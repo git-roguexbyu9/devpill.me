@@ -9,4 +9,4 @@ images: []
 weight: 
 ---
 
-This section is actively being developed and has a champion (person spearheading the development).
+This section is in the backlog of requested future sections. If you want to create this section, join the [devpill.me Discord](https://discord.gg/A376gXnmht) and let us know!
